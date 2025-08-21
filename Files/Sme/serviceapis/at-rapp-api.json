@@ -1,0 +1,26 @@
+{
+  "apiName": "at-rapp-api",
+  "aefProfiles": [
+    {
+      "aefId": "at-rapp-provider",
+      "versions": [
+        {
+          "apiVersion": "v1",
+          "expiry": "2030-01-01T00:00:00.000Z",
+          "resources": [
+            {
+              "resourceName": "automation-test",
+              "commType": "REQUEST_RESPONSE",
+              "uri": "/automation/test",
+              "custOpName": "POST"
+            }
+          ]
+        }
+      ],
+      "protocol": "HTTP_1_1",
+      "dataFormat": "JSON",
+      "securityMethods": ["Oauth"]
+    }
+  ],
+  "description": "Automation Testing rApp API"
+}

@@ -1,0 +1,11 @@
+{
+  "infoTypeId": "type2",
+  "body": {
+    "info_job_data_schema": {
+      "\$schema": "http://json-schema.org/draft-06/schema#",
+      "title": "STD_Type1_1.0.0",
+      "description": "Minimal type just to enable DME"
+    },
+    "info_type_information": {}
+  }
+}

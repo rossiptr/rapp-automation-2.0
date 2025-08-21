@@ -1,0 +1,9 @@
+{
+  "info_job_data_schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "RICConfiguration_1.0.0",
+    "description": "RIC configuration data for test automation",
+    "topic": "ric-config-updates",
+    "bootStrapServers": "onap-strimzi-kafka-bootstrap.onap:9092"
+  }
+}

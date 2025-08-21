@@ -1,0 +1,6 @@
+apiVersion: v2
+name: at-rapp-chart
+description: Automated Testing rApp Framework
+type: application
+version: 2.0.0
+appVersion: "2.1"

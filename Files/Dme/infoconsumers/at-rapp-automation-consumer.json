@@ -1,0 +1,12 @@
+{
+  "info_type_id": "ric-configuration",
+  "job_owner": "at-rapp-automation",
+  "job_definition": {
+    "deliveryInfo": {
+      "topic": "ric-configuration",
+      "bootStrapServers": "onap-strimzi-kafka-bootstrap.onap:9092"
+    }
+  },
+  "job_result_uri": "http://at-rapp-automation:5000/consumer/job",
+  "status_notification_uri": "http://at-rapp-automation:5000/consumer/supervision"
+}

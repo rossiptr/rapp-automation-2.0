@@ -1,0 +1,26 @@
+metadata:
+  application_name: rapp-automation
+  application_provider: TEEP 2025 Student
+  release_date_time: 2025-08-20T09:31:06+00:00
+  entry_definition_type: asd
+
+Source: asd.mf
+Source: Artifacts/Deployment/HELM/at-rapp-chart-2.0.0.tgz
+Source: Definitions/asd.yaml
+Source: Definitions/asd_types.yaml
+Source: TOSCA-Metadata/TOSCA.meta
+Source: Files/Acm/definition/compositions.json
+Source: Files/Acm/instances/at-rapp-instance.json
+Source: Files/Sme/serviceapis/at-rapp-api.json
+Source: Files/Sme/invokers/invoker-app1.json
+Source: Files/Sme/invokers/invoker-influxdb.json
+Source: Files/Sme/providers/provider-function-1.json
+Source: Files/Dme/infoproducers/at-rapp-automation-producer.json
+Source: Files/Dme/infoconsumers/at-rapp-automation-consumer.json
+Source: Files/Dme/infoconsumers/topology-data-consumer.json
+Source: Files/Dme/producerinfotypes/automation-test-data.json
+Source: Files/Dme/producerinfotypes/interface-validation-results.json
+Source: Files/Dme/producerinfotypes/performance-metrics.json
+Source: Files/Dme/consumerinfotypes/network-topology.json
+Source: Files/Dme/consumerinfotypes/ric-configuration.json
+Source: Files/Dme/types/type.json

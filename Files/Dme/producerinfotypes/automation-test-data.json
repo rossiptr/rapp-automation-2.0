@@ -1,0 +1,9 @@
+{
+  "info_job_data_schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "AutomationTestData_1.0.0",
+    "description": "Automation test data and results for O-RAN interfaces",
+    "topic": "automation-test-results",
+    "bootStrapServers": "onap-strimzi-kafka-bootstrap.onap:9092"
+  }
+}

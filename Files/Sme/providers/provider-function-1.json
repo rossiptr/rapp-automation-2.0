@@ -1,0 +1,16 @@
+{
+  "apiProvDomInfo": "Test Automation Provider Domain",
+  "apiProvFuncs": [
+    {
+      "apiProvFuncInfo": "Test Automation Framework as APF",
+      "apiProvFuncRole": "APF",
+      "regInfo": { "apiProvPubKey": "NOT USED here" }
+    },
+    {
+      "apiProvFuncInfo": "Test Specification Handler as AEF",
+      "apiProvFuncRole": "AEF",
+      "regInfo": { "apiProvPubKey": "NOT USED here" }
+    }
+  ],
+  "regSec": "plain"
+}

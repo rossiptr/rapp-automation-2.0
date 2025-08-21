@@ -1,0 +1,9 @@
+{
+  "info_producer_supervision_callback_url": "http://at-rapp-automation:5000/producer/supervision",
+  "supported_info_types": [
+    "automation-test-data",
+    "performance-metrics",
+    "interface-validation-results"
+  ],
+  "info_job_callback_url": "http://at-rapp-automation:5000/producer/job"
+}

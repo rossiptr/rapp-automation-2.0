@@ -1,0 +1,38 @@
+tosca_definitions_version: tosca_simple_yaml_1_2
+description: rApp Automation Framework
+imports:
+  - asd_types.yaml
+topology_template:
+  node_templates:
+    applicationServiceDescriptor:
+      type: tosca.nodes.asd
+      description: "at-rapp-automation"
+      properties:
+        descriptor_id: 07ae6514-b714-4665-bc89-1a1f8a22bf7c
+        descriptor_invariant_id: 3219e813-649c-4e72-88a6-32414748b233
+        descriptor_version: 2.0.0
+        schema_version: 2.0
+        function_description: rApp Automation Framework
+        provider: Rossi Putri Rusliadi
+        application_name: at-rapp-automation
+        application_version: "2.1"
+        sme_enabled: true
+        sme_files:
+          service_apis_path: "Files/Sme/serviceapis"
+          invokers_path: "Files/Sme/invokers"
+          providers_path: "Files/Sme/providers"
+        dme_enabled: true
+        dme_files:
+          producers_path: "Files/Dme/infoproducers"
+          consumers_path: "Files/Dme/infoconsumers"
+          producer_types_path: "Files/Dme/producerinfotypes"
+          consumer_types_path: "Files/Dme/consumerinfotypes"
+      artifacts:
+        at-rapp-chart:
+          type: tosca.artifacts.asd.deploymentItem
+          file: "Artifacts/Deployment/HELM/at-rapp-chart-2.0.0.tgz"
+          properties:
+            artifact_type: "helm_chart"
+            target_server: "chartmuseum"
+            target_server_uri: "http://chartmuseum.chartmuseum:8080/api/charts"
+            item_id: 1
